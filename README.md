@@ -18,6 +18,7 @@ At 2.6x SDE, a business that pays its owner $250K/yr costs ~$650K. With an SBA 7
 ## The files
 
 - **[SUPPLY_CHAIN.md](SUPPLY_CHAIN.md)**: **start here.** Supply-chain niches ranked by where *I* have an edge (fluent Chinese, full-stack automation, New England), plus a 90-day plan.
+- **[ORDER_ENTRY.md](ORDER_ENTRY.md)**: founder deep dive on AI order entry for distributors: competitors, my edge, outreach list, scripts, go/no-go.
 - **[INDUSTRIES.md](INDUSTRIES.md)**: 20 niches ranked, each with why it's aging, the tech gap, and the angle in.
 - **[PLAYBOOK.md](PLAYBOOK.md)**: how to break in, along three paths: **buy** (ETA/search), **build** (vertical software/AI), **hybrid** (start a service and run it on better tech).
 - **[SOURCES.md](SOURCES.md)**: every link, plus caveats on the data.

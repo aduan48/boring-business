@@ -28,6 +28,8 @@
 - **Why me:** Big forwarders ignore small accounts. Small brokers can't speak to Chinese suppliers or build software.
 
 ### 2. AI order entry for small New England distributors
+> **Deep dive: [ORDER_ENTRY.md](ORDER_ENTRY.md).** The generic idea is crowded (Canals $35M, Conexiom, and the ERPs' own AI agents). The wedges are Chinese-language orders and white-glove service for tiny Maine distributors.
+
 **Edge: ★★★★☆** · Capital: very low · Path: build
 - **Customer:** Family-owned MRO, fastener, packaging, plumbing-supply and food-service distributors ($5–50M revenue).
 - **Product:** Read emailed/faxed POs and write them into their ERP or a spreadsheet. This is exactly my Sheets-sync and registration-automation work, aimed at a business.
